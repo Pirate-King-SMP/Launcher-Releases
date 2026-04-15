@@ -1,0 +1,2 @@
+# Launcher-Releases
+pirateking.app
